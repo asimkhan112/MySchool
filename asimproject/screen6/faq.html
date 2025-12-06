@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ's - MySchool</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <div class="logo-icon">M</div>
+                    <span>MySchool</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="../screen1/index.html">Home</a></li>
+                    <li><a href="../screen2/about.html">About</a></li>
+                    <li class="dropdown">
+                        <a href="#">Our Services <span class="arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="../screen3/candidates.html">Candidates</a></li>
+                            <li><a href="../screen5/schools.html">Schools</a></li>
+                            <li><a href="../screen4/companies.html">Companies</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="active">FAQ</a></li>
+                    <li><a href="../screen7/contact.html">Contact</a></li>
+                </ul>
+                <button class="btn btn-primary">Start Free Trial</button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>FAQ's</h1>
+            <p class="hero-subtitle">Frequently Asked Questions</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Clear Answers To Your <span class="highlight">Common Questions</span></h2>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="faq-tabs">
+                <button class="tab-btn active" data-category="candidate">
+                    <span class="tab-icon">👤</span>
+                    Candidate
+                    <span class="tab-subtitle">Candidates related FAQs</span>
+                </button>
+                <button class="tab-btn" data-category="company">
+                    <span class="tab-icon">🏢</span>
+                    Company
+                    <span class="tab-subtitle">Company related FAQs</span>
+                </button>
+                <button class="tab-btn" data-category="school">
+                    <span class="tab-icon">🎓</span>
+                    School
+                    <span class="tab-subtitle">School related FAQs</span>
+                </button>
+            </div>
+
+            <!-- Candidate FAQs -->
+            <div class="faq-content active" id="candidate">
+                <h3 class="faq-category-title">Candidate FAQ</h3>
+                <p class="faq-category-subtitle">Candidates related FAQs</p>
+                
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How do I create an account on MySchool?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Creating an account is simple and free! Click on the "Start Free Trial" button, fill in your personal details, upload your CV, and you're ready to start exploring opportunities. The entire process takes less than 5 minutes.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Is MySchool completely free for candidates?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! MySchool is 100% free for all candidates. We believe in providing equal opportunities for everyone. There are no hidden fees or premium plans for job seekers.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How does the matching process work?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our intelligent matching system analyzes your profile, skills, education, and preferences to connect you with the most suitable opportunities. We consider factors like location, industry, and career goals to ensure the best matches.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can I apply to multiple internships at once?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! You can apply to as many internships or work-study programs as you like. We encourage you to explore multiple opportunities to increase your chances of finding the perfect fit.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How do I prepare for interviews through MySchool?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer comprehensive interview preparation services including coaching sessions with experts, mock interviews, resume reviews, and tips specific to your target companies. Check our resources section for more details.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What types of opportunities are available?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>MySchool offers a wide range of opportunities including internships, work-study programs, apprenticeships, and entry-level positions across various industries such as technology, finance, healthcare, marketing, and more.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Company FAQs -->
+            <div class="faq-content" id="company">
+                <h3 class="faq-category-title">Company FAQ</h3>
+                <p class="faq-category-subtitle">Company related FAQs</p>
+                
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How can my company post job opportunities?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Simply create a company account, verify your business, and you can start posting opportunities immediately. Our platform makes it easy to create detailed job listings and manage applications all in one place.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Is there a cost for companies to use MySchool?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>MySchool offers a free tier for companies with basic features. For advanced features like priority listing, advanced analytics, and dedicated support, we offer premium plans tailored to your needs.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How do we screen candidates?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our platform provides robust screening tools including skill assessments, background verification, and AI-powered candidate ranking. You can also set custom criteria to filter candidates based on your requirements.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can we manage multiple job postings?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! Our dashboard allows you to manage unlimited job postings, track applications, schedule interviews, and communicate with candidates all from a single interface.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What kind of support does MySchool provide?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We provide dedicated recruitment support, help with job posting optimization, candidate sourcing assistance, and strategic advice to improve your talent acquisition strategies.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How quickly can we expect to receive applications?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Most job postings receive applications within 24-48 hours. Our matching algorithm actively promotes your listings to relevant candidates, ensuring quick and quality responses.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- School FAQs -->
+            <div class="faq-content" id="school">
+                <h3 class="faq-category-title">School FAQ</h3>
+                <p class="faq-category-subtitle">School related FAQs</p>
+                
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How can our school partner with MySchool?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Partnering with MySchool is easy! Contact our partnership team, and we'll guide you through the onboarding process. We offer dedicated support to help integrate our platform with your career services.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What benefits does the partnership offer?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Partner schools get access to exclusive company connections, dedicated student placement support, detailed analytics on student placements, and co-branded career events to enhance your institution's reputation.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can we track our students' placement progress?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! Our school dashboard provides comprehensive analytics including application rates, interview conversions, placement statistics, and industry-wise breakdowns for your students.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Is there a cost for schools to join?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer flexible partnership models including free basic access. Premium features and dedicated support are available through our partnership programs. Contact us for a customized quote.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How do students from our school sign up?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Students can sign up individually or you can batch upload student profiles. We also offer SSO integration for seamless access using your institution's credentials.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can we organize campus recruitment events?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! MySchool helps organize virtual and on-campus recruitment events, connecting your students directly with our partner companies. We handle the logistics while you focus on your students.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Still Have Questions Section -->
+    <section class="still-questions">
+        <div class="container">
+            <div class="questions-box">
+                <h2>Still Have Questions?</h2>
+                <p>Can't find the answer you're looking for? Please contact our friendly team.</p>
+                <a href="../screen7/contact.html" class="btn btn-primary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">M</div>
+                        <span>MySchool</span>
+                    </div>
+                    <p>Your trusted partner in connecting students with their dream internships and work-study opportunities. We bridge the gap between education and employment.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../screen1/index.html">Home</a></li>
+                        <li><a href="../screen2/about.html">About</a></li>
+                        <li><a href="#">Our Services</a></li>
+                        <li><a href="../screen7/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            +91 00000000
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            dummy@gmail.com
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            Office Address
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
